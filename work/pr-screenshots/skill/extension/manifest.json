@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "PR Screenshots",
+  "version": "0.1.0",
+  "description": "ローカルの pr_shots.py が配信するスクリーンショットを、GitHub の PR に添付して URL を返す",
+  "permissions": ["alarms", "storage", "scripting"],
+  "host_permissions": ["http://127.0.0.1:47321/*", "https://github.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
