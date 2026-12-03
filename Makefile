@@ -111,3 +111,7 @@ repos: ## 選択中profileのrepo取得・開発依存導入
 .PHONY: rust-lsp-setup
 rust-lsp-setup: ## 会社用: rustup に rust-analyzer / rust-src を追加
 	bash work/rust/install.sh
+
+.PHONY: pr-screenshots-setup
+pr-screenshots-setup: ## 会社用: スクショを PR に貼る Claude skill を導入
+	bash work/pr-screenshots/install.sh

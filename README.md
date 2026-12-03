@@ -647,3 +647,7 @@ profile 選択中は Homebrew ラッパーによる共通 Brewfile の自動更�
 会社端末で rust-analyzer（エディタ・Claude Code の Rust LSP）を使う場合は、
 `make rust-lsp-setup` で rustup に `rust-analyzer` と `rust-src` を追加します。
 `work` / `work/*` profile 専用で、rustup が未導入なら停止します。
+
+会社端末で Claude Code からスクリーンショットを PR 本文に貼る場合は、
+`make pr-screenshots-setup` で `~/.claude/skills/pr-screenshots` を導入します。
+`work` / `work/*` profile 専用です。Chrome 拡張の読み込みなどは [work/pr-screenshots/README.md](work/pr-screenshots/README.md) を参照してください。
