@@ -12,7 +12,7 @@ subcommands:
 GitHub へのログインはブラウザにあるものを使い、本文の更新は gh の認証を使う。ここでは認証情報を扱わない。
 
 usage:
-  pr_shots.py paste --pr 51574 --dir tmp/screenshots [--caption 01_a.png=見出し] [--no-edit] [--no-kick]
+  pr_shots.py paste --pr 123 --dir tmp/screenshots [--caption 01_a.png=見出し] [--no-edit] [--no-kick]
   pr_shots.py reload
 """
 
