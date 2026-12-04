@@ -34,8 +34,14 @@ autoload -Uz _zinit
 # ZENO_HOMEはzeno.zsh読み込み前に設定する必要がある
 export ZENO_HOME=~/.config/zeno
 
+# 初回スペース（auto-snippet）で毎シェル `deno cache` が走り、数秒固まるのを防ぐ。
+# キャッシュはプラグインの install/update 時だけ作る。
+export ZENO_DISABLE_EXECUTE_CACHE_COMMAND=1
+
 # zeno.zsh（fast-syntax-highlightingより先に読み込む必要がある）
-zinit ice lucid depth"1" blockf pick"zeno-bootstrap.zsh"
+zinit ice lucid depth"1" blockf pick"zeno-bootstrap.zsh" \
+  atclone'deno cache --node-modules-dir=auto --no-lock --no-check src/cli.ts' \
+  atpull'%atclone'
 zinit light yuki-yano/zeno.zsh
 
 # Prezto の代わりとなるプラグイン
